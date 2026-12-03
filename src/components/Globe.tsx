@@ -265,7 +265,7 @@ export default function Globe() {
           data-home={i === 0 || undefined}
         >
           <span className="globe-tag">
-            {"flag" in p ? <Flag code={p.flag} /> : p.country}
+            <Flag code={p.flag} />
           </span>
         </div>
       ))}

@@ -77,7 +77,7 @@ export const steps = [
 
 // Where our teams sit, and the client countries the globe's lines run to
 // (each line lands on a major city: Colombo, London, Los Angeles, Kuala Lumpur)
-export const home = { country: "Sri Lanka", lat: 6.93, lon: 79.86 };
+export const home = { country: "Sri Lanka", flag: "lk", lat: 6.93, lon: 79.86 } as const;
 
 export const clients = [
   { country: "United Kingdom", flag: "gb", lat: 51.51, lon: -0.13 },

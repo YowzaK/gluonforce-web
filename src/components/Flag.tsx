@@ -1,6 +1,6 @@
 import { useId } from "react";
 
-export type FlagCode = "gb" | "us" | "my";
+export type FlagCode = "gb" | "us" | "my" | "lk";
 
 // 14-point star for the Malaysian flag
 const star = (cx: number, cy: number, R: number, r: number) =>
@@ -26,6 +26,9 @@ export default function Flag({ code }: { code: FlagCode }) {
         <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" strokeWidth="6" />
       </svg>
     );
+  if (code === "lk")
+    // eslint-disable-next-line @next/next/no-img-element -- tiny static flag, no optimisation needed
+    return <img className="flag" src="/flags/lk.png" width={32} height={16} alt="" aria-hidden="true" />;
   if (code === "us")
     return (
       <svg className="flag" viewBox="0 0 57 30" aria-hidden="true">

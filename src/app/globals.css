@@ -562,8 +562,8 @@ p {
   text-transform: uppercase;
   color: var(--white);
 }
-/* Client tags are just a flag */
-.globe-label:not([data-home]) .globe-tag {
+/* Tags are just a flag */
+.globe-tag {
   padding: 5px;
 }
 .globe-tag .flag {
